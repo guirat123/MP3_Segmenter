@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #e2e8f0;
+  background: #0b1220;
+}
+
+.card {
+  @apply rounded-2xl border border-slate-800 bg-[#111827]/75 p-5 shadow-xl shadow-black/20 backdrop-blur;
+}
+
+@keyframes pulse {
+  from {
+    transform: scaleY(0.65);
+    opacity: 0.55;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
